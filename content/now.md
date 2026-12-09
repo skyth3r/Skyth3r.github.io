@@ -43,6 +43,8 @@ Casually cycle to run errands when needed 🚴🏽‍♂️
 
 🇳🇵 Nepal
 
+🇮🇳 India
+
 ### 2024
 
 🇬🇷 Greece
@@ -81,4 +83,4 @@ Casually cycle to run errands when needed 🚴🏽‍♂️
 Haven't played any video games recently
 ---
 
-Last updated: 8 Dec 2026
+Last updated: 9 Dec 2026
