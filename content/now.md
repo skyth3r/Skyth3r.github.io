@@ -64,17 +64,17 @@ Casually cycle to run errands when needed 🚴🏽‍♂️
 
 *Data sourced from [Letterboxd](https://letterboxd.com/)*
 
+* [The End of Oak Street](https://letterboxd.com/film/the-end-of-oak-street/)
 * [Other Mommy](https://letterboxd.com/film/other-mommy/)
 * [Resident Evil](https://letterboxd.com/film/resident-evil-2026/)
-* [Colony](https://letterboxd.com/film/colony-2026/)
 
 ### Recently watched TV shows
 
 *Data sourced from [Serializd](https://www.serializd.com/)*
 
+* [Peacemaker, Season 2](https://www.serializd.com/show/110492)
 * [Peacemaker, Season 1](https://www.serializd.com/show/110492)
 * [Severance, Season 1](https://www.serializd.com/show/95396)
-* [Cyberpunk: Edgerunners, Cyberpunk: Edgerunners 2](https://www.serializd.com/show/105248)
 
 ## 🎮 Video Games
 
@@ -83,4 +83,4 @@ Casually cycle to run errands when needed 🚴🏽‍♂️
 Haven't played any video games recently
 ---
 
-Last updated: 15 Dec 2026
+Last updated: 16 Dec 2026
