@@ -72,9 +72,9 @@ Casually cycle to run errands when needed 🚴🏽‍♂️
 
 *Data sourced from [Serializd](https://www.serializd.com/)*
 
+* [Lanterns, Season 1](https://www.serializd.com/show/95350)
 * [Peacemaker, Season 2](https://www.serializd.com/show/110492)
 * [Peacemaker, Season 1](https://www.serializd.com/show/110492)
-* [Severance, Season 1](https://www.serializd.com/show/95396)
 
 ## 🎮 Video Games
 
@@ -83,4 +83,4 @@ Casually cycle to run errands when needed 🚴🏽‍♂️
 Haven't played any video games recently
 ---
 
-Last updated: 17 Dec 2026
+Last updated: 18 Dec 2026
