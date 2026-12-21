@@ -64,9 +64,9 @@ Casually cycle to run errands when needed 🚴🏽‍♂️
 
 *Data sourced from [Letterboxd](https://letterboxd.com/)*
 
+* [Avengers: Doomsday](https://letterboxd.com/film/avengers-doomsday/)
 * [The End of Oak Street](https://letterboxd.com/film/the-end-of-oak-street/)
 * [Other Mommy](https://letterboxd.com/film/other-mommy/)
-* [Resident Evil](https://letterboxd.com/film/resident-evil-2026/)
 
 ### Recently watched TV shows
 
@@ -83,4 +83,4 @@ Casually cycle to run errands when needed 🚴🏽‍♂️
 Haven't played any video games recently
 ---
 
-Last updated: 20 Dec 2026
+Last updated: 21 Dec 2026
